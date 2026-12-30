@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CrispBite – Explore Our Menu</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ===================== HEADER & NAVIGATION ===================== -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#home" class="brand-logo" aria-label="CrispBite Home">
+        <span class="logo-icon" aria-hidden="true">🍔</span>
+        <span class="logo-text">Crisp<span>Bite</span></span>
+      </a>
+
+     
+      <input type="checkbox" id="nav-toggle" class="nav-toggle" aria-label="Toggle navigation" />
+      <label for="nav-toggle" class="nav-toggle-label" aria-hidden="true">
+        <span></span>
+        <span></span>
+        <span></span>
+      </label>
+
+      <nav class="main-nav" aria-label="Primary Navigation">
+        <ul class="nav-links">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu" class="active">Menu</a></li>
+          <li><a href="#about">About us</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+
+      <div class="header-actions">
+        <form class="search-box" role="search" action="#menu">
+          <label for="header-search" class="sr-only">Search menu</label>
+          <input type="search" id="header-search" placeholder="Search dishes..." />
+          <button type="submit" aria-label="Search">🔍</button>
+        </form>
+        <a href="#cart" class="cart-btn" aria-label="Shopping Cart">
+          <span aria-hidden="true">🛒</span>
+          <span class="cart-badge">2</span>
+        </a>
+        <a href="#signup" class="btn-signup">Sign Up</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===================== PAGE BANNER ===================== -->
+  <section class="page-banner" id="home">
+    <div class="container banner-content">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="#home">Home</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page">Menu</span>
+      </nav>
+      <p class="eyebrow">FRESH &amp; DELICIOUS</p>
+      <h1 class="banner-title">Explore our menu</h1>
+      <p class="banner-subtitle">
+        Handcrafted burgers, wood-fired pizzas, crisp salads, and refreshing drinks—made to order with fresh, locally sourced ingredients.
+      </p>
+    </div>
+  </section>
+
+  <!-- ===================== MAIN MENU SECTION ===================== -->
+  <main class="menu-section" id="menu">
+    <div class="container menu-layout">
+
+     
+      <aside class="filter-sidebar" aria-label="Menu Filters">
+        <form class="filter-form" action="#menu">
+          <div class="filter-header">
+            <h2>Filters</h2>
+            <button type="reset" class="clear-filters-btn">Clear Filters</button>
+          </div>
+
+         
+          <fieldset class="filter-group">
+            <legend>Categories</legend>
+            <label class="custom-control">
+              <input type="checkbox" name="category" value="burgers" checked />
+              <span>Burgers</span>
+              <span class="count">(12)</span>
+            </label>
+            <label class="custom-control">
+              <input type="checkbox" name="category" value="pizza" />
+              <span>Pizzas</span>
+              <span class="count">(8)</span>
+            </label>
+            <label class="custom-control">
+              <input type="checkbox" name="category" value="salads" />
+              <span>Fresh Salads</span>
+              <span class="count">(6)</span>
+            </label>
+            <label class="custom-control">
+              <input type="checkbox" name="category" value="sides" />
+              <span>Sides &amp; Fries</span>
+              <span class="count">(9)</span>
+            </label>
+            <label class="custom-control">
+              <input type="checkbox" name="category" value="drinks" />
+              <span>Drinks &amp; Shakes</span>
+              <span class="count">(7)</span>
+            </label>
+          </fieldset>
+
+          
+          <fieldset class="filter-group">
+            <legend>Price Range</legend>
+            <div class="price-range-wrap">
+              <label for="price-slider" class="sr-only">Maximum price</label>
+              <input type="range" id="price-slider" min="5" max="40" value="25" class="price-slider" />
+              <div class="price-labels">
+                <span>$5</span>
+                <span class="price-current">Up to $25</span>
+                <span>$40</span>
+              </div>
+            </div>
+          </fieldset>
+
+          
+          <fieldset class="filter-group">
+            <legend>Customer Rating</legend>
+            <label class="custom-control">
+              <input type="radio" name="rating" value="4.5" checked />
+              <span class="stars">★★★★★</span>
+              <span>4.5 &amp; up</span>
+            </label>
+            <label class="custom-control">
+              <input type="radio" name="rating" value="4.0" />
+              <span class="stars">★★★★☆</span>
+              <span>4.0 &amp; up</span>
+            </label>
+            <label class="custom-control">
+              <input type="radio" name="rating" value="3.5" />
+              <span class="stars">★★★☆☆</span>
+              <span>3.5 &amp; up</span>
+            </label>
+          </fieldset>
+
+          
+          <fieldset class="filter-group">
+            <legend>Dietary Options</legend>
+            <label class="custom-control">
+              <input type="checkbox" name="diet" value="veg" />
+              <span>Vegetarian</span>
+            </label>
+            <label class="custom-control">
+              <input type="checkbox" name="diet" value="vegan" />
+              <span>Vegan</span>
+            </label>
+            <label class="custom-control">
+              <input type="checkbox" name="diet" value="gluten-free" />
+              <span>Gluten-Free</span>
+            </label>
+            <label class="custom-control">
+              <input type="checkbox" name="diet" value="spicy" />
+              <span>Spicy 🌶️</span>
+            </label>
+          </fieldset>
+        </form>
+      </aside>
+
+     
+      <section class="product-area" aria-label="Menu Items">
+        
+        <div class="sorting-row">
+          <p class="results-count">Showing <strong>8</strong> of 42 dishes</p>
+          <div class="sort-control">
+            <label for="sort-select">Sort by:</label>
+            <select id="sort-select" name="sort">
+              <option value="popular">Popularity</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="rating">Highest Rated</option>
+            </select>
+          </div>
+        </div>
+
+        <!-- Product Grid (8 Cards) -->
+        <div class="product-grid">
+
+          <!-- Card 1 -->
+          <div class="product-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=600&q=80" alt="Classic Smash Burger with melted cheddar and crisp lettuce" />
+              <span class="badge badge-popular">Best Seller</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="rating" aria-label="Rated 4.9 out of 5">★ 4.9</span>
+                <span class="prep-time">15 min</span>
+              </div>
+              <h3 class="card-title">Classic Smash Burger</h3>
+              <p class="card-desc">Double smashed beef patty, aged cheddar, crisp lettuce, pickles, and house sauce on a brioche bun.</p>
+              <div class="card-footer">
+                <span class="price">$12.99</span>
+                <button type="button" class="add-btn" aria-label="Add Classic Smash Burger to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 2 -->
+          <div class="product-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?auto=format&fit=crop&w=600&q=80" alt="Margherita Wood-Fired Pizza with fresh basil" />
+              <span class="badge badge-veg">Veg</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="rating" aria-label="Rated 4.8 out of 5">★ 4.8</span>
+                <span class="prep-time">20 min</span>
+              </div>
+              <h3 class="card-title">Margherita Pizza</h3>
+              <p class="card-desc">San Marzano tomato sauce, fresh mozzarella di bufala, sweet basil, and extra-virgin olive oil.</p>
+              <div class="card-footer">
+                <span class="price">$15.50</span>
+                <button type="button" class="add-btn" aria-label="Add Margherita Pizza to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 3 -->
+          <div class="product-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1626082927389-6cd097cdc6ec?auto=format&fit=crop&w=600&q=80" alt="Spicy Crispy Chicken sandwich and strips" />
+              <span class="badge badge-spicy">Spicy</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="rating" aria-label="Rated 4.7 out of 5">★ 4.7</span>
+                <span class="prep-time">18 min</span>
+              </div>
+              <h3 class="card-title">Nashville Hot Chicken</h3>
+              <p class="card-desc">Buttermilk-fried crispy chicken coated in cayenne glaze, served with tangy coleslaw and dill pickles.</p>
+              <div class="card-footer">
+                <span class="price">$13.75</span>
+                <button type="button" class="add-btn" aria-label="Add Nashville Hot Chicken to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 4 -->
+          <div class="product-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?auto=format&fit=crop&w=600&q=80" alt="Mediterranean Harvest Salad Bowl" />
+              <span class="badge badge-new">Healthy</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="rating" aria-label="Rated 4.6 out of 5">★ 4.6</span>
+                <span class="prep-time">10 min</span>
+              </div>
+              <h3 class="card-title">Harvest Grain Bowl</h3>
+              <p class="card-desc">Roasted sweet potatoes, avocado, cherry tomatoes, baby greens, chickpeas, and tahini dressing.</p>
+              <div class="card-footer">
+                <span class="price">$11.25</span>
+                <button type="button" class="add-btn" aria-label="Add Harvest Grain Bowl to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 5 -->
+          <div class="product-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=600&q=80" alt="Golden Truffle Parmesan Fries" />
+              <span class="badge badge-popular">Fan Fav</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="rating" aria-label="Rated 4.8 out of 5">★ 4.8</span>
+                <span class="prep-time">12 min</span>
+              </div>
+              <h3 class="card-title">Truffle Parmesan Fries</h3>
+              <p class="card-desc">Hand-cut crispy golden fries tossed in white truffle oil, grated parmesan, and fresh parsley.</p>
+              <div class="card-footer">
+                <span class="price">$6.99</span>
+                <button type="button" class="add-btn" aria-label="Add Truffle Parmesan Fries to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 6 -->
+          <div class="product-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1565299585323-38d6b0865b47?auto=format&fit=crop&w=600&q=80" alt="Smoky Beef Tacos with cilantro and lime" />
+              <span class="badge badge-new">New</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="rating" aria-label="Rated 4.7 out of 5">★ 4.7</span>
+                <span class="prep-time">15 min</span>
+              </div>
+              <h3 class="card-title">Street Style Beef Tacos</h3>
+              <p class="card-desc">Three warm corn tortillas filled with charred skirt steak, diced onions, cilantro, and salsa verde.</p>
+              <div class="card-footer">
+                <span class="price">$14.00</span>
+                <button type="button" class="add-btn" aria-label="Add Street Style Beef Tacos to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 7 -->
+          <div class="product-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=600&q=80" alt="Refreshing Berry Citrus Cooler Drink" />
+              <span class="badge badge-veg">Vegan</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="rating" aria-label="Rated 4.9 out of 5">★ 4.9</span>
+                <span class="prep-time">5 min</span>
+              </div>
+              <h3 class="card-title">Berry Citrus Cooler</h3>
+              <p class="card-desc">House-made sparkling lemonade infused with muddled strawberries, fresh mint, and a hint of lime.</p>
+              <div class="card-footer">
+                <span class="price">$4.99</span>
+                <button type="button" class="add-btn" aria-label="Add Berry Citrus Cooler to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Card 8 -->
+          <div class="product-card">
+            <div class="card-image-wrap">
+              <img src="https://images.unsplash.com/photo-1606313564200-e75d5e30476c?auto=format&fit=crop&w=600&q=80" alt="Warm Chocolate Lava Cake" />
+              <span class="badge badge-popular">Sweet Treat</span>
+            </div>
+            <div class="card-body">
+              <div class="card-meta">
+                <span class="rating" aria-label="Rated 4.9 out of 5">★ 4.9</span>
+                <span class="prep-time">14 min</span>
+              </div>
+              <h3 class="card-title">Molten Chocolate Cake</h3>
+              <p class="card-desc">Rich dark chocolate cake with a warm, gooey ganache center, dusted lightly with powdered sugar.</p>
+              <div class="card-footer">
+                <span class="price">$8.50</span>
+                <button type="button" class="add-btn" aria-label="Add Molten Chocolate Cake to cart">+</button>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer" id="contact">
+    <div class="container footer-grid">
+      <div class="footer-col footer-brand">
+        <a href="#home" class="brand-logo footer-logo">
+          <span class="logo-icon" aria-hidden="true">🍔</span>
+          <span class="logo-text">Crisp<span>Bite</span></span>
+        </a>
+        <p>Serving bold flavors, fresh ingredients, and comforting favorites straight to your table since 2020.</p>
+      </div>
+
+      <div class="footer-col">
+        <h3>Explore</h3>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#menu">Full Menu</a></li>
+          <li><a href="#about">Our Story</a></li>
+          <li><a href="#contact">Locations</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Information</h3>
+        <ul>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="#delivery">Delivery Info</a></li>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#terms">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h3>Contact</h3>
+        <ul class="contact-list">
+          <li>124 Flavor Street, Food District</li>
+          <li><a href="mailto:hello@crispbite.com">hello@crispbite.com</a></li>
+          <li><a href="tel:+15552345678">+1 (555) 234-5678</a></li>
+          <li>Open Daily: 10:00 AM – 11:00 PM</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <div class="container">
+        <p>&copy; 2026 CrispBite. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+</body>
+</html>
